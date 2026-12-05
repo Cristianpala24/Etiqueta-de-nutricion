@@ -3,12 +3,15 @@
 
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="porciones.js" defer></script>
   <title>Nutrition Label</title>
   <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700,800" rel="stylesheet">
   <link href="style.css" rel="stylesheet">
 </head>
 
 <body>
+  <div class="control"><label for="porciones">Porciones que vas a comer: <output id="n">1</output></label><input id="porciones" type="range" min="0.5" max="8" step="0.5" value="1"><p>Las cifras de la etiqueta se recalculan. Valores de ejemplo, no son consejo nutricional.</p></div>
   <div class="label">
     <header>
       <h1 class="bold">Nutrition Facts</h1>
